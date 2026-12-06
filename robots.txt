@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://divinecluespublishing.github.io/sitemap.xml
+Sitemap: https://divinecluespublishing.com/sitemap.xml

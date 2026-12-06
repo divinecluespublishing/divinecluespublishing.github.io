@@ -1,48 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://divinecluespublishing.github.io/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://divinecluespublishing.com/</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://divinecluespublishing.github.io/privacy.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <loc>https://divinecluespublishing.com/links/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://divinecluespublishing.com/links/marla/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://divinecluespublishing.com/privacy.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://divinecluespublishing.github.io/recipes/irish-soda-bread.html</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
+    <loc>https://divinecluespublishing.com/recipes/irish-soda-bread.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://divinecluespublishing.github.io/recipes/colcannon.html</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
+    <loc>https://divinecluespublishing.com/recipes/colcannon.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://divinecluespublishing.github.io/recipes/boxty.html</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
+    <loc>https://divinecluespublishing.com/recipes/boxty.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://divinecluespublishing.github.io/recipes/irish-stew.html</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
+    <loc>https://divinecluespublishing.com/recipes/irish-stew.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://divinecluespublishing.github.io/recipes/potato-farls.html</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
+    <loc>https://divinecluespublishing.com/recipes/potato-farls.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://divinecluespublishing.github.io/recipes/champ.html</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
+    <loc>https://divinecluespublishing.com/recipes/champ.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://divinecluespublishing.github.io/recipes/barmbrack.html</loc>
-    <lastmod>2026-11-17</lastmod>
-    <priority>0.7</priority>
+    <loc>https://divinecluespublishing.com/recipes/barmbrack.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.5</priority>
   </url>
 </urlset>
